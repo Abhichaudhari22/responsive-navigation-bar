@@ -1,0 +1,58 @@
+/* Custom styles for the responsive navbar demo */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Ensure nav links align to the right on larger screens (ms-auto on ul handles this) */
+.navbar-brand {
+  font-weight: 700;
+}
+
+/* Slightly increase clickable area of nav links */
+.nav-link {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* CTA button spacing */
+.navbar .btn {
+  padding: 0.35rem 0.9rem;
+}
+
+/* Active link indicator */
+.nav-link.active,
+.nav-link:focus {
+  position: relative;
+}
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.5rem;
+  height: 3px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 2px;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Demo section styling */
+section {
+  border-bottom: 1px solid #eee;
+}
+
+/* Ensure navbar's toggler has enough contrast */
+.navbar-dark .navbar-toggler-icon {
+  filter: brightness(0.95) contrast(1.1);
+}
+
+/* Small devices: make links appear stacked with spacing when collapsed (Bootstrap handles this, but add a touch) */
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link {
+    padding: 0.6rem 1rem;
+  }
+}
