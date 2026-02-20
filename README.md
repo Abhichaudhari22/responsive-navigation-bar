@@ -17,4 +17,4 @@ How to use:
 
 Notes:
 - This demo uses Bootstrap via CDN. If you need offline usage, download Bootstrap assets and update the links in `index.html`.
-- Customize colors by editing the `bg-primary` class or override in `styles.css`.
+- Customize colors by editing the `bg-primary` class or override in `styles.css.
